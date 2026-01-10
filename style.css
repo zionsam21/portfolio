@@ -1,4 +1,4 @@
-/* Reset & Base Styles */
+
 * {
     margin: 0;
     padding: 0;
@@ -6,7 +6,7 @@
 }
 
 :root {
-    /* Enhanced Pink/Lavender Palette */
+    
     --primary: #FF4081;
     --primary-light: #FF80AB;
     --primary-dark: #F50057;
@@ -21,12 +21,12 @@
     --text-light: #B0B7C3;
     --text-lighter: #E0E0E0;
     
-    /* Gradients */
+    
     --gradient-primary: linear-gradient(135deg, #FF4081 0%, #9C27B0 100%);
     --gradient-accent: linear-gradient(135deg, #E040FB 0%, #7B1FA2 100%);
     --gradient-dark: linear-gradient(145deg, #0A0A0A 0%, #1A1A2E 100%);
     
-    /* Effects */
+   
     --radius-sm: 12px;
     --radius-md: 24px;
     --radius-lg: 40px;
@@ -45,7 +45,7 @@ body {
     overflow-x: hidden;
 }
 
-/* Background Shapes */
+
 .bg-shapes {
     position: fixed;
     top: 0;
